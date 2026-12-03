@@ -57,36 +57,30 @@ Interactive educational platform with dynamic tests on chemical formulation and 
 
 ---
 
-### 💬 Chat Channels (Minecraft Plugin)
-Lightweight chat channels plugin for Paper that lets players switch between channels and sync messages to Discord via webhooks.
+### 🗒 Stikly - Web and App
+Stikly turns your desktop into a real bulletin board. Each note is its own small window —without borders or a Windows title bar— so you can have as many as you like, in any color you choose, pinned wherever you want.
 
-🔗 https://modrinth.com/plugin/chat-channels-wilkcraft  
-💻 https://github.com/wilkcraft/chat-channels
-
----
-
-### 🔗 Link Sender (Minecraft Plugin)
-Is a simple plugin to create and send clickable links in Minecraft chat. Manage links easily with commands and permissions.
-
-🔗 https://modrinth.com/plugin/link-sender  
-💻 https://github.com/wilkcraft/linkSender
+🔗 https://stikly.wilkcraft.work/  
+💻 https://github.com/wilkcraft/stikly
 
 ---
 
-### 🔒 Safe Chest (Minecraft Plugin)
-Is a simple plugin to protect your chests with ownership rights, access for friends and full control. Simple, lightweight and secure.
+### 🌍 Raft World (Minecraft Mod)
+Start on a tiny raft in an endless ocean. Survive and rebuild the world.
 
-🔗 https://modrinth.com/plugin/safe-chest  
-💻 https://github.com/wilkcraft/safe-chest
+🔗 https://raft.wilkcraft.work/  
+🔗 https://modrinth.com/mod/raft-world  
+🔗 https://www.curseforge.com/minecraft/mc-mods/raft-world  
+💻 https://github.com/wilkcraft/RaftWorld
 
 ---
 
-### 🌍 Build Sandbox (Minecraft Mod)
-Creates a separate creative flat world for testing builds without affecting survival gameplay.
+### Vaeltrix (Minecraft Mod)
+Elemental and psychic powers: fire, water, air, rock, plant and chaos magic.
 
-🔗 https://modrinth.com/mod/build-sandbox  
-🔗 https://www.curseforge.com/minecraft/mc-mods/build-sandbox  
-💻 https://github.com/wilkcraft/BuildSandbox
+🔗 https://vaeltrix.wilkcraft.work/  
+🔗 https://www.curseforge.com/minecraft/mc-mods/vaeltrix   
+💻 https://github.com/wilkcraft/Vaeltrix 
 
 ---
 
@@ -96,13 +90,6 @@ Fully functional online store with cart system, checkout flow and payment simula
 🔗 https://shop.wilkcraft.work  
 💻 https://github.com/wilkcraft/shop  
 💳 Test card: 4242 4242 4242 4242 · 12/34 · 123
-
----
-
-### 👑 Imperio Universal
-Official website of the Universal Empire server. Events and active community. Join now!
-
-🔗 https://iu.wilkcraft.work
 
 ---
 
