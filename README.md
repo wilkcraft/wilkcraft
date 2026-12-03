@@ -85,9 +85,11 @@ Elemental and psychic powers: fire, water, air, rock, plant and chaos magic.
 ---
 
 ### 🛒 Online Shop Demo (Spanish)
-Fully functional online store with cart system, checkout flow and payment simulation (Stripe test mode).
+A fully functional online shop with a realistic purchasing process, including a shopping basket, checkout and payment simulation (Stripe test), as well as user registration and login. The project focuses on UX, business logic and front-end/back-end architecture.
 
-🔗 https://shop.wilkcraft.work  
+🧪 Test project: you can complete a purchase at no actual cost using a test card.
+
+🔗 https://capalab.wilkcraft.work/  
 💻 https://github.com/wilkcraft/shop  
 💳 Test card: 4242 4242 4242 4242 · 12/34 · 123
 
